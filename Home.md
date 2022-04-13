@@ -13,7 +13,7 @@ To download this program, either download the [pre-compiled zip folder]() that c
 ### The Toolbar
 At the top of the program is the Toolbar which contains all the ["Steps"](#steps) and ["Tools"](#tools) for using this program.
 ### Tools
-[Click me to visit the in-depth tutorial on **TOOLS**!]()
+[Click me to visit the in-depth tutorial on **TOOLS**!](https://github.com/crazyne55/CSharp-Macros/wiki/Tools)
 
 ### Steps
-[Click me to visit the in-depth tutorial on **STEPS**!]()
+[Click me to visit the in-depth tutorial on **STEPS**!](https://github.com/crazyne55/CSharp-Macros/wiki/Steps)
