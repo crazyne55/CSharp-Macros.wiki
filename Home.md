@@ -4,9 +4,9 @@
 ---
 ## Getting Started
 ---
-### PREREQUISITES: .NET FRAMEWORK RUNTIME IS REQUIRED FOR THE PROGRAM TO WORK
+### PREREQUISITES: .NET FRAMEWORK RUNTIME IS REQUIRED FOR THE PROGRAM TO WORK (So we think)
 
-To download this program, either download the [pre-compiled zip folder]() that contains the executible file along with the required files packed inside, or clone/download the project and run the included command for compiling the program using CSC (if you do not have CSC, please either download the pre-compiled version, or the [.NET Framework](https://dotnet.microsoft.com/en-us/download/dotnet-framework) from Microsoft).
+To download this program, either download the [pre-compiled zip folder]() that contains the executible file along with the required files packed with it, or clone/download the project and build from the source via Visual Studio 2022.
 
 
 ---
